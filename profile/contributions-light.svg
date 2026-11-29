@@ -1,68 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
 <defs><linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0969da" stop-opacity="0.38"/><stop offset="100%" stop-color="#0969da" stop-opacity="0.01"/></linearGradient></defs>
 <rect width="100%" height="100%" rx="12" fill="#ffffff"/>
-<path d="M 12.00 82.62 C 17.20 73.21, 32.80 26.12, 43.20 26.12 C 53.60 52.02, 64.00 202.69, 74.40 238.00 C 84.80 238.00, 95.20 238.00, 105.60 238.00 C 116.00 223.88, 126.40 176.79, 136.80 153.25 C 147.20 129.71, 157.60 96.75, 168.00 96.75 C 178.40 106.17, 188.80 209.75, 199.20 209.75 C 209.60 207.40, 220.00 101.46, 230.40 82.62 C 240.80 82.62, 251.20 82.62, 261.60 96.75 C 272.00 122.65, 282.40 238.00, 292.80 238.00 C 303.20 226.23, 313.60 47.31, 324.00 26.12 C 334.40 26.12, 344.80 106.17, 355.20 110.88 C 365.60 110.88, 376.00 70.85, 386.40 54.38 C 396.80 37.90, 407.20 12.00, 417.60 12.00 C 428.00 35.54, 438.40 157.96, 448.80 195.62 C 459.20 233.29, 469.60 233.29, 480.00 238.00 C 490.40 238.00, 500.80 223.88, 511.20 223.88 C 521.60 223.88, 532.00 238.00, 542.40 238.00 C 552.80 235.65, 563.20 216.81, 573.60 209.75 C 584.00 202.69, 594.40 195.62, 604.80 195.62 C 615.20 200.33, 625.60 230.94, 636.00 238.00 C 646.40 238.00, 656.80 238.00, 667.20 238.00 C 677.60 226.23, 688.00 188.56, 698.40 167.38 C 708.80 146.19, 719.20 110.88, 729.60 110.88 C 740.00 122.65, 750.40 221.52, 760.80 238.00 C 771.20 238.00, 781.60 214.46, 792.00 209.75 C 802.40 209.75, 812.80 209.75, 823.20 209.75 C 833.60 212.10, 844.00 223.88, 854.40 223.88 C 864.80 193.27, 875.20 37.90, 885.60 26.12 C 896.00 26.12, 906.40 117.94, 916.80 153.25 C 927.20 188.56, 942.80 223.88, 948.00 238.00 L 948.00 238 L 12.00 238 Z" fill="url(#areaGradient)" stroke="none"/>
-<path d="M 12.00 82.62 C 17.20 73.21, 32.80 26.12, 43.20 26.12 C 53.60 52.02, 64.00 202.69, 74.40 238.00 C 84.80 238.00, 95.20 238.00, 105.60 238.00 C 116.00 223.88, 126.40 176.79, 136.80 153.25 C 147.20 129.71, 157.60 96.75, 168.00 96.75 C 178.40 106.17, 188.80 209.75, 199.20 209.75 C 209.60 207.40, 220.00 101.46, 230.40 82.62 C 240.80 82.62, 251.20 82.62, 261.60 96.75 C 272.00 122.65, 282.40 238.00, 292.80 238.00 C 303.20 226.23, 313.60 47.31, 324.00 26.12 C 334.40 26.12, 344.80 106.17, 355.20 110.88 C 365.60 110.88, 376.00 70.85, 386.40 54.38 C 396.80 37.90, 407.20 12.00, 417.60 12.00 C 428.00 35.54, 438.40 157.96, 448.80 195.62 C 459.20 233.29, 469.60 233.29, 480.00 238.00 C 490.40 238.00, 500.80 223.88, 511.20 223.88 C 521.60 223.88, 532.00 238.00, 542.40 238.00 C 552.80 235.65, 563.20 216.81, 573.60 209.75 C 584.00 202.69, 594.40 195.62, 604.80 195.62 C 615.20 200.33, 625.60 230.94, 636.00 238.00 C 646.40 238.00, 656.80 238.00, 667.20 238.00 C 677.60 226.23, 688.00 188.56, 698.40 167.38 C 708.80 146.19, 719.20 110.88, 729.60 110.88 C 740.00 122.65, 750.40 221.52, 760.80 238.00 C 771.20 238.00, 781.60 214.46, 792.00 209.75 C 802.40 209.75, 812.80 209.75, 823.20 209.75 C 833.60 212.10, 844.00 223.88, 854.40 223.88 C 864.80 193.27, 875.20 37.90, 885.60 26.12 C 896.00 26.12, 906.40 117.94, 916.80 153.25 C 927.20 188.56, 942.80 223.88, 948.00 238.00" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="12.00" cy="82.62" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 29 Oct 2026 | Contributions: 11 | X: 0 | Y: 11 | SVG X: 12.00 | SVG Y: 82.62</title></circle>
-<circle cx="12.00" cy="82.62" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="43.20" cy="26.12" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 30 Oct 2026 | Contributions: 15 | X: 1 | Y: 15 | SVG X: 43.20 | SVG Y: 26.12</title></circle>
-<circle cx="43.20" cy="26.12" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="74.40" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 31 Oct 2026 | Contributions: 0 | X: 2 | Y: 0 | SVG X: 74.40 | SVG Y: 238.00</title></circle>
+<path d="M 12.00 116.93 C 17.20 137.11, 32.80 217.82, 43.20 238.00 C 53.60 238.00, 64.00 238.00, 74.40 238.00 C 84.80 229.93, 95.20 203.02, 105.60 189.57 C 116.00 176.12, 126.40 157.29, 136.80 157.29 C 147.20 162.67, 157.60 221.86, 168.00 221.86 C 178.40 220.51, 188.80 159.98, 199.20 149.21 C 209.60 149.21, 220.00 149.21, 230.40 157.29 C 240.80 172.08, 251.20 238.00, 261.60 238.00 C 272.00 231.27, 282.40 129.04, 292.80 116.93 C 303.20 116.93, 313.60 162.67, 324.00 165.36 C 334.40 165.36, 344.80 142.49, 355.20 133.07 C 365.60 123.65, 376.00 108.86, 386.40 108.86 C 396.80 115.58, 407.20 155.94, 417.60 173.43 C 428.00 190.92, 438.40 204.37, 448.80 213.79 C 459.20 223.20, 469.60 225.89, 480.00 229.93 C 490.40 233.96, 500.80 238.00, 511.20 238.00 C 521.60 221.86, 532.00 147.87, 542.40 133.07 C 552.80 133.07, 563.20 133.07, 573.60 149.21 C 584.00 166.70, 594.40 223.20, 604.80 238.00 C 615.20 238.00, 625.60 238.00, 636.00 238.00 C 646.40 221.86, 656.80 159.98, 667.20 141.14 C 677.60 125.00, 688.00 125.00, 698.40 125.00 C 708.80 141.14, 719.20 227.24, 729.60 238.00 C 740.00 238.00, 750.40 201.68, 760.80 189.57 C 771.20 177.46, 781.60 165.36, 792.00 165.36 C 802.40 166.70, 812.80 197.64, 823.20 197.64 C 833.60 189.57, 844.00 118.27, 854.40 116.93 C 864.80 116.93, 875.20 169.39, 885.60 189.57 C 896.00 209.75, 906.40 238.00, 916.80 238.00 C 927.20 209.75, 942.80 56.39, 948.00 20.07 L 948.00 238 L 12.00 238 Z" fill="url(#areaGradient)" stroke="none"/>
+<path d="M 12.00 116.93 C 17.20 137.11, 32.80 217.82, 43.20 238.00 C 53.60 238.00, 64.00 238.00, 74.40 238.00 C 84.80 229.93, 95.20 203.02, 105.60 189.57 C 116.00 176.12, 126.40 157.29, 136.80 157.29 C 147.20 162.67, 157.60 221.86, 168.00 221.86 C 178.40 220.51, 188.80 159.98, 199.20 149.21 C 209.60 149.21, 220.00 149.21, 230.40 157.29 C 240.80 172.08, 251.20 238.00, 261.60 238.00 C 272.00 231.27, 282.40 129.04, 292.80 116.93 C 303.20 116.93, 313.60 162.67, 324.00 165.36 C 334.40 165.36, 344.80 142.49, 355.20 133.07 C 365.60 123.65, 376.00 108.86, 386.40 108.86 C 396.80 115.58, 407.20 155.94, 417.60 173.43 C 428.00 190.92, 438.40 204.37, 448.80 213.79 C 459.20 223.20, 469.60 225.89, 480.00 229.93 C 490.40 233.96, 500.80 238.00, 511.20 238.00 C 521.60 221.86, 532.00 147.87, 542.40 133.07 C 552.80 133.07, 563.20 133.07, 573.60 149.21 C 584.00 166.70, 594.40 223.20, 604.80 238.00 C 615.20 238.00, 625.60 238.00, 636.00 238.00 C 646.40 221.86, 656.80 159.98, 667.20 141.14 C 677.60 125.00, 688.00 125.00, 698.40 125.00 C 708.80 141.14, 719.20 227.24, 729.60 238.00 C 740.00 238.00, 750.40 201.68, 760.80 189.57 C 771.20 177.46, 781.60 165.36, 792.00 165.36 C 802.40 166.70, 812.80 197.64, 823.20 197.64 C 833.60 189.57, 844.00 118.27, 854.40 116.93 C 864.80 116.93, 875.20 169.39, 885.60 189.57 C 896.00 209.75, 906.40 238.00, 916.80 238.00 C 927.20 209.75, 942.80 56.39, 948.00 20.07" fill="none" stroke="#0969da" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="12.00" cy="116.93" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 30 Oct 2026 | Contributions: 15 | X: 0 | Y: 15 | SVG X: 12.00 | SVG Y: 116.93</title></circle>
+<circle cx="12.00" cy="116.93" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="43.20" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 31 Oct 2026 | Contributions: 0 | X: 1 | Y: 0 | SVG X: 43.20 | SVG Y: 238.00</title></circle>
+<circle cx="43.20" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="74.40" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 01 Nov 2026 | Contributions: 0 | X: 2 | Y: 0 | SVG X: 74.40 | SVG Y: 238.00</title></circle>
 <circle cx="74.40" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="105.60" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 01 Nov 2026 | Contributions: 0 | X: 3 | Y: 0 | SVG X: 105.60 | SVG Y: 238.00</title></circle>
-<circle cx="105.60" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="136.80" cy="153.25" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 02 Nov 2026 | Contributions: 6 | X: 4 | Y: 6 | SVG X: 136.80 | SVG Y: 153.25</title></circle>
-<circle cx="136.80" cy="153.25" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="168.00" cy="96.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 03 Nov 2026 | Contributions: 10 | X: 5 | Y: 10 | SVG X: 168.00 | SVG Y: 96.75</title></circle>
-<circle cx="168.00" cy="96.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="199.20" cy="209.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 04 Nov 2026 | Contributions: 2 | X: 6 | Y: 2 | SVG X: 199.20 | SVG Y: 209.75</title></circle>
-<circle cx="199.20" cy="209.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="230.40" cy="82.62" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 05 Nov 2026 | Contributions: 11 | X: 7 | Y: 11 | SVG X: 230.40 | SVG Y: 82.62</title></circle>
-<circle cx="230.40" cy="82.62" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="261.60" cy="96.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 06 Nov 2026 | Contributions: 10 | X: 8 | Y: 10 | SVG X: 261.60 | SVG Y: 96.75</title></circle>
-<circle cx="261.60" cy="96.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="292.80" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 07 Nov 2026 | Contributions: 0 | X: 9 | Y: 0 | SVG X: 292.80 | SVG Y: 238.00</title></circle>
-<circle cx="292.80" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="324.00" cy="26.12" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 08 Nov 2026 | Contributions: 15 | X: 10 | Y: 15 | SVG X: 324.00 | SVG Y: 26.12</title></circle>
-<circle cx="324.00" cy="26.12" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="355.20" cy="110.88" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 09 Nov 2026 | Contributions: 9 | X: 11 | Y: 9 | SVG X: 355.20 | SVG Y: 110.88</title></circle>
-<circle cx="355.20" cy="110.88" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="386.40" cy="54.38" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 10 Nov 2026 | Contributions: 13 | X: 12 | Y: 13 | SVG X: 386.40 | SVG Y: 54.38</title></circle>
-<circle cx="386.40" cy="54.38" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="417.60" cy="12.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 11 Nov 2026 | Contributions: 16 | X: 13 | Y: 16 | SVG X: 417.60 | SVG Y: 12.00</title></circle>
-<circle cx="417.60" cy="12.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="448.80" cy="195.62" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 12 Nov 2026 | Contributions: 3 | X: 14 | Y: 3 | SVG X: 448.80 | SVG Y: 195.62</title></circle>
-<circle cx="448.80" cy="195.62" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="480.00" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 13 Nov 2026 | Contributions: 0 | X: 15 | Y: 0 | SVG X: 480.00 | SVG Y: 238.00</title></circle>
-<circle cx="480.00" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="511.20" cy="223.88" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 14 Nov 2026 | Contributions: 1 | X: 16 | Y: 1 | SVG X: 511.20 | SVG Y: 223.88</title></circle>
-<circle cx="511.20" cy="223.88" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="542.40" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 15 Nov 2026 | Contributions: 0 | X: 17 | Y: 0 | SVG X: 542.40 | SVG Y: 238.00</title></circle>
-<circle cx="542.40" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="573.60" cy="209.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 16 Nov 2026 | Contributions: 2 | X: 18 | Y: 2 | SVG X: 573.60 | SVG Y: 209.75</title></circle>
-<circle cx="573.60" cy="209.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="604.80" cy="195.62" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 17 Nov 2026 | Contributions: 3 | X: 19 | Y: 3 | SVG X: 604.80 | SVG Y: 195.62</title></circle>
-<circle cx="604.80" cy="195.62" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="636.00" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 18 Nov 2026 | Contributions: 0 | X: 20 | Y: 0 | SVG X: 636.00 | SVG Y: 238.00</title></circle>
+<circle cx="105.60" cy="189.57" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 02 Nov 2026 | Contributions: 6 | X: 3 | Y: 6 | SVG X: 105.60 | SVG Y: 189.57</title></circle>
+<circle cx="105.60" cy="189.57" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="136.80" cy="157.29" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 03 Nov 2026 | Contributions: 10 | X: 4 | Y: 10 | SVG X: 136.80 | SVG Y: 157.29</title></circle>
+<circle cx="136.80" cy="157.29" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="168.00" cy="221.86" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 04 Nov 2026 | Contributions: 2 | X: 5 | Y: 2 | SVG X: 168.00 | SVG Y: 221.86</title></circle>
+<circle cx="168.00" cy="221.86" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="199.20" cy="149.21" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 05 Nov 2026 | Contributions: 11 | X: 6 | Y: 11 | SVG X: 199.20 | SVG Y: 149.21</title></circle>
+<circle cx="199.20" cy="149.21" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="230.40" cy="157.29" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 06 Nov 2026 | Contributions: 10 | X: 7 | Y: 10 | SVG X: 230.40 | SVG Y: 157.29</title></circle>
+<circle cx="230.40" cy="157.29" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="261.60" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 07 Nov 2026 | Contributions: 0 | X: 8 | Y: 0 | SVG X: 261.60 | SVG Y: 238.00</title></circle>
+<circle cx="261.60" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="292.80" cy="116.93" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 08 Nov 2026 | Contributions: 15 | X: 9 | Y: 15 | SVG X: 292.80 | SVG Y: 116.93</title></circle>
+<circle cx="292.80" cy="116.93" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="324.00" cy="165.36" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 09 Nov 2026 | Contributions: 9 | X: 10 | Y: 9 | SVG X: 324.00 | SVG Y: 165.36</title></circle>
+<circle cx="324.00" cy="165.36" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="355.20" cy="133.07" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 10 Nov 2026 | Contributions: 13 | X: 11 | Y: 13 | SVG X: 355.20 | SVG Y: 133.07</title></circle>
+<circle cx="355.20" cy="133.07" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="386.40" cy="108.86" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 11 Nov 2026 | Contributions: 16 | X: 12 | Y: 16 | SVG X: 386.40 | SVG Y: 108.86</title></circle>
+<circle cx="386.40" cy="108.86" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="417.60" cy="173.43" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 12 Nov 2026 | Contributions: 8 | X: 13 | Y: 8 | SVG X: 417.60 | SVG Y: 173.43</title></circle>
+<circle cx="417.60" cy="173.43" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="448.80" cy="213.79" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 13 Nov 2026 | Contributions: 3 | X: 14 | Y: 3 | SVG X: 448.80 | SVG Y: 213.79</title></circle>
+<circle cx="448.80" cy="213.79" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="480.00" cy="229.93" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 14 Nov 2026 | Contributions: 1 | X: 15 | Y: 1 | SVG X: 480.00 | SVG Y: 229.93</title></circle>
+<circle cx="480.00" cy="229.93" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="511.20" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 15 Nov 2026 | Contributions: 0 | X: 16 | Y: 0 | SVG X: 511.20 | SVG Y: 238.00</title></circle>
+<circle cx="511.20" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="542.40" cy="133.07" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 16 Nov 2026 | Contributions: 13 | X: 17 | Y: 13 | SVG X: 542.40 | SVG Y: 133.07</title></circle>
+<circle cx="542.40" cy="133.07" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="573.60" cy="149.21" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 17 Nov 2026 | Contributions: 11 | X: 18 | Y: 11 | SVG X: 573.60 | SVG Y: 149.21</title></circle>
+<circle cx="573.60" cy="149.21" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="604.80" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 18 Nov 2026 | Contributions: 0 | X: 19 | Y: 0 | SVG X: 604.80 | SVG Y: 238.00</title></circle>
+<circle cx="604.80" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="636.00" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 19 Nov 2026 | Contributions: 0 | X: 20 | Y: 0 | SVG X: 636.00 | SVG Y: 238.00</title></circle>
 <circle cx="636.00" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="667.20" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 19 Nov 2026 | Contributions: 0 | X: 21 | Y: 0 | SVG X: 667.20 | SVG Y: 238.00</title></circle>
-<circle cx="667.20" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="698.40" cy="167.38" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 20 Nov 2026 | Contributions: 5 | X: 22 | Y: 5 | SVG X: 698.40 | SVG Y: 167.38</title></circle>
-<circle cx="698.40" cy="167.38" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="729.60" cy="110.88" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 21 Nov 2026 | Contributions: 9 | X: 23 | Y: 9 | SVG X: 729.60 | SVG Y: 110.88</title></circle>
-<circle cx="729.60" cy="110.88" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="760.80" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 22 Nov 2026 | Contributions: 0 | X: 24 | Y: 0 | SVG X: 760.80 | SVG Y: 238.00</title></circle>
-<circle cx="760.80" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="792.00" cy="209.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 23 Nov 2026 | Contributions: 2 | X: 25 | Y: 2 | SVG X: 792.00 | SVG Y: 209.75</title></circle>
-<circle cx="792.00" cy="209.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="823.20" cy="209.75" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 24 Nov 2026 | Contributions: 2 | X: 26 | Y: 2 | SVG X: 823.20 | SVG Y: 209.75</title></circle>
-<circle cx="823.20" cy="209.75" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="854.40" cy="223.88" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 25 Nov 2026 | Contributions: 1 | X: 27 | Y: 1 | SVG X: 854.40 | SVG Y: 223.88</title></circle>
-<circle cx="854.40" cy="223.88" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="885.60" cy="26.12" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 26 Nov 2026 | Contributions: 15 | X: 28 | Y: 15 | SVG X: 885.60 | SVG Y: 26.12</title></circle>
-<circle cx="885.60" cy="26.12" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="916.80" cy="153.25" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 27 Nov 2026 | Contributions: 6 | X: 29 | Y: 6 | SVG X: 916.80 | SVG Y: 153.25</title></circle>
-<circle cx="916.80" cy="153.25" r="2.5" fill="#0969da" pointer-events="none"/>
-<circle cx="948.00" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 28 Nov 2026 | Contributions: 0 | X: 30 | Y: 0 | SVG X: 948.00 | SVG Y: 238.00</title></circle>
-<circle cx="948.00" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="667.20" cy="141.14" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 20 Nov 2026 | Contributions: 12 | X: 21 | Y: 12 | SVG X: 667.20 | SVG Y: 141.14</title></circle>
+<circle cx="667.20" cy="141.14" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="698.40" cy="125.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 21 Nov 2026 | Contributions: 14 | X: 22 | Y: 14 | SVG X: 698.40 | SVG Y: 125.00</title></circle>
+<circle cx="698.40" cy="125.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="729.60" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 22 Nov 2026 | Contributions: 0 | X: 23 | Y: 0 | SVG X: 729.60 | SVG Y: 238.00</title></circle>
+<circle cx="729.60" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="760.80" cy="189.57" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 23 Nov 2026 | Contributions: 6 | X: 24 | Y: 6 | SVG X: 760.80 | SVG Y: 189.57</title></circle>
+<circle cx="760.80" cy="189.57" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="792.00" cy="165.36" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 24 Nov 2026 | Contributions: 9 | X: 25 | Y: 9 | SVG X: 792.00 | SVG Y: 165.36</title></circle>
+<circle cx="792.00" cy="165.36" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="823.20" cy="197.64" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 25 Nov 2026 | Contributions: 5 | X: 26 | Y: 5 | SVG X: 823.20 | SVG Y: 197.64</title></circle>
+<circle cx="823.20" cy="197.64" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="854.40" cy="116.93" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 26 Nov 2026 | Contributions: 15 | X: 27 | Y: 15 | SVG X: 854.40 | SVG Y: 116.93</title></circle>
+<circle cx="854.40" cy="116.93" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="885.60" cy="189.57" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 27 Nov 2026 | Contributions: 6 | X: 28 | Y: 6 | SVG X: 885.60 | SVG Y: 189.57</title></circle>
+<circle cx="885.60" cy="189.57" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="916.80" cy="238.00" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 28 Nov 2026 | Contributions: 0 | X: 29 | Y: 0 | SVG X: 916.80 | SVG Y: 238.00</title></circle>
+<circle cx="916.80" cy="238.00" r="2.5" fill="#0969da" pointer-events="none"/>
+<circle cx="948.00" cy="20.07" r="11" fill="#ffffff" fill-opacity="0" pointer-events="all"><title>Date: 29 Nov 2026 | Contributions: 27 | X: 30 | Y: 27 | SVG X: 948.00 | SVG Y: 20.07</title></circle>
+<circle cx="948.00" cy="20.07" r="2.5" fill="#0969da" pointer-events="none"/>
 </svg>
