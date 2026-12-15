@@ -1,11 +1,9 @@
-
 name: Update README cards
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    - cron: "7 */6 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
 
