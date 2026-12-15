@@ -24,10 +24,12 @@ API_URL = "https://api.github.com"
 TIMEZONE = ZoneInfo("Asia/Kolkata")
 NOW = dt.datetime.now(TIMEZONE)
 TODAY = NOW.date()
+
 START_DATE = TODAY - dt.timedelta(days=30)
+HISTORY_START = dt.date(2008, 1, 1)
 
 SINCE = dt.datetime.combine(
-    START_DATE,
+    HISTORY_START,
     dt.time.min,
     tzinfo=TIMEZONE,
 ).astimezone(dt.timezone.utc).isoformat()
@@ -54,12 +56,18 @@ DARK = {
     "bg": "#0d1117",
     "line": "#58a6ff",
     "point": "#79c0ff",
+    "text": "#c9d1d9",
+    "muted": "#8b949e",
+    "divider": "#30363d",
 }
 
 LIGHT = {
     "bg": "#ffffff",
     "line": "#0969da",
     "point": "#0969da",
+    "text": "#24292f",
+    "muted": "#57606a",
+    "divider": "#d0d7de",
 }
 
 
@@ -173,7 +181,11 @@ def paginate(path, params=None):
         for link in headers.get("Link", "").split(","):
 
             if 'rel="next"' in link:
-                next_url = link.split(";")[0].strip().strip("<>")
+                next_url = (
+                    link.split(";")[0]
+                    .strip()
+                    .strip("<>")
+                )
                 break
 
         url = next_url
@@ -194,7 +206,6 @@ def fetch_repositories():
 
     repositories = {}
 
-    # Personal, collaborator and organization repositories.
     for repo in paginate(
         "/user/repos",
         {
@@ -206,7 +217,6 @@ def fetch_repositories():
     ):
         repositories[repo["id"]] = repo
 
-    # Include publicly owned repositories.
     for repo in paginate(
         f"/users/{USERNAME}/repos",
         {"type": "owner"},
@@ -217,7 +227,7 @@ def fetch_repositories():
 
 
 # ============================================================
-# FETCH COMMITS FROM EVERY BRANCH
+# FETCH COMMITS FROM ALL BRANCHES
 # ============================================================
 
 def fetch_all_commits():
@@ -252,7 +262,6 @@ def fetch_all_commits():
 
                 head_sha = branch["commit"]["sha"]
 
-                # Avoid scanning identical branch heads.
                 if head_sha in seen_heads:
                     continue
 
@@ -275,34 +284,36 @@ def fetch_all_commits():
 
                     sha = commit["sha"]
 
-                    # Avoid counting the same commit twice.
                     if sha in seen_commits:
                         continue
 
                     author = commit.get("author") or {}
 
-                    if author.get("login", "").lower() != USERNAME.lower():
+                    if (
+                        author.get("login", "").lower()
+                        != USERNAME.lower()
+                    ):
                         continue
 
-                    timestamp = commit["commit"]["author"]["date"]
+                    timestamp = (
+                        commit["commit"]["author"]["date"]
+                    )
 
                     date = dt.datetime.fromisoformat(
                         timestamp.replace("Z", "+00:00")
                     ).astimezone(TIMEZONE).date()
 
-                    if START_DATE <= date <= TODAY:
+                    if HISTORY_START <= date <= TODAY:
 
                         seen_commits.add(sha)
                         daily[date] += 1
 
         except urllib.error.HTTPError as error:
 
-            # Empty Git repository.
             if error.code == 409:
                 print(f"Skipping empty repository: {name}")
                 continue
 
-            # Fail instead of publishing incomplete statistics.
             raise RuntimeError(
                 f"Unable to scan {name}: HTTP {error.code}"
             ) from error
@@ -314,7 +325,7 @@ def fetch_all_commits():
 
 
 # ============================================================
-# PREPARE GRAPH DATA
+# PREPARE 31-DAY GRAPH
 # ============================================================
 
 daily = fetch_all_commits()
@@ -353,7 +364,7 @@ POINTS = [
 
 
 # ============================================================
-# SMOOTH CURVE
+# SMOOTH GRAPH CURVE
 # ============================================================
 
 def clamp(value, minimum, maximum):
@@ -408,7 +419,7 @@ AREA_PATH = (
 
 
 # ============================================================
-# SVG GENERATOR
+# CONTRIBUTION GRAPH SVG
 # ============================================================
 
 def generate_svg(theme, filename):
@@ -490,24 +501,285 @@ def generate_svg(theme, filename):
 
 
 # ============================================================
-# GENERATE BOTH THEMES
+# CALCULATE ALL-BRANCH STREAKS
 # ============================================================
 
-generate_svg(DARK, "contributions-dark.svg")
-generate_svg(LIGHT, "contributions-light.svg")
+def calculate_streaks(daily):
+
+    active_days = sorted(
+        date for date, count in daily.items()
+        if count > 0 and date <= TODAY
+    )
+
+    total_commits = sum(daily.values())
+
+    longest = 0
+    running = 0
+    previous = None
+
+    longest_start = None
+    longest_end = None
+    running_start = None
+
+    for date in active_days:
+
+        if previous and date == previous + dt.timedelta(days=1):
+            running += 1
+        else:
+            running = 1
+            running_start = date
+
+        if running > longest:
+            longest = running
+            longest_start = running_start
+            longest_end = date
+
+        previous = date
+
+    # Today does not break the streak until the day ends.
+    cursor = TODAY
+
+    if daily.get(cursor, 0) == 0:
+        cursor -= dt.timedelta(days=1)
+
+    current_end = cursor
+    current = 0
+
+    while daily.get(cursor, 0) > 0:
+        current += 1
+        cursor -= dt.timedelta(days=1)
+
+    current_start = (
+        cursor + dt.timedelta(days=1)
+        if current > 0
+        else None
+    )
+
+    return {
+        "total": total_commits,
+        "current": current,
+        "longest": longest,
+        "first_commit": (
+            active_days[0] if active_days else None
+        ),
+        "current_start": current_start,
+        "current_end": current_end if current else None,
+        "longest_start": longest_start,
+        "longest_end": longest_end,
+    }
+
+
+def format_range(start, end):
+
+    if not start or not end:
+        return "No active streak"
+
+    if start == end:
+        return start.strftime("%b %d, %Y")
+
+    if start.year == end.year:
+        return (
+            f"{start.strftime('%b %d')} - "
+            f"{end.strftime('%b %d, %Y')}"
+        )
+
+    return (
+        f"{start.strftime('%b %d, %Y')} - "
+        f"{end.strftime('%b %d, %Y')}"
+    )
+
+
+# ============================================================
+# CUSTOM STREAK CARD SVG
+# ============================================================
+
+def generate_streak_card(theme, filename):
+
+    stats = calculate_streaks(daily)
+
+    total = stats["total"]
+    current = stats["current"]
+    longest = stats["longest"]
+
+    bg = theme["bg"]
+    text = theme["text"]
+    muted = theme["muted"]
+    accent = theme["line"]
+    divider = theme["divider"]
+
+    first_commit = stats["first_commit"]
+
+    total_range = (
+        f"{first_commit.strftime('%b %d, %Y')} - Present"
+        if first_commit
+        else "No commits"
+    )
+
+    current_range = format_range(
+        stats["current_start"],
+        stats["current_end"],
+    )
+
+    longest_range = format_range(
+        stats["longest_start"],
+        stats["longest_end"],
+    )
+
+    svg = f"""
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="495" height="180"
+     viewBox="0 0 495 180"
+     role="img">
+
+    <title>All-branch commit streak</title>
+
+    <desc>
+        Total commits: {total}.
+        Current streak: {current} days.
+        Longest streak: {longest} days.
+        Timezone: Asia/Kolkata.
+    </desc>
+
+    <rect width="495" height="180"
+          rx="12" fill="{bg}"/>
+
+    <g font-family="Arial, Helvetica, sans-serif"
+       text-anchor="middle">
+
+        <line x1="165" y1="30"
+              x2="165" y2="150"
+              stroke="{divider}"/>
+
+        <line x1="330" y1="30"
+              x2="330" y2="150"
+              stroke="{divider}"/>
+
+        <!-- Total commits -->
+
+        <text x="82.5" y="75"
+              font-size="28"
+              font-weight="700"
+              fill="{text}">
+            {total:,}
+        </text>
+
+        <text x="82.5" y="102"
+              font-size="13"
+              fill="{muted}">
+            Total Commits
+        </text>
+
+        <text x="82.5" y="124"
+              font-size="9"
+              fill="{muted}">
+            {html.escape(total_range)}
+        </text>
+
+        <!-- Current streak -->
+
+        <circle cx="247.5" cy="68"
+                r="37"
+                fill="none"
+                stroke="{accent}"
+                stroke-width="3"/>
+
+        <text x="247.5" y="78"
+              font-size="30"
+              font-weight="700"
+              fill="{text}">
+            {current}
+        </text>
+
+        <text x="247.5" y="125"
+              font-size="14"
+              font-weight="600"
+              fill="{accent}">
+            Current Streak
+        </text>
+
+        <text x="247.5" y="145"
+              font-size="9"
+              fill="{muted}">
+            {html.escape(current_range)}
+        </text>
+
+        <!-- Longest streak -->
+
+        <text x="412.5" y="75"
+              font-size="28"
+              font-weight="700"
+              fill="{text}">
+            {longest}
+        </text>
+
+        <text x="412.5" y="102"
+              font-size="13"
+              fill="{muted}">
+            Longest Streak
+        </text>
+
+        <text x="412.5" y="124"
+              font-size="9"
+              fill="{muted}">
+            {html.escape(longest_range)}
+        </text>
+
+    </g>
+
+</svg>
+"""
+
+    output_path = OUTPUT / filename
+
+    output_path.write_text(
+        svg.strip(),
+        encoding="utf-8",
+    )
+
+    print(f"Generated: {output_path}")
+
+
+# ============================================================
+# GENERATE ALL FOUR CARDS
+# ============================================================
+
+generate_svg(
+    DARK,
+    "contributions-dark.svg",
+)
+
+generate_svg(
+    LIGHT,
+    "contributions-light.svg",
+)
+
+generate_streak_card(
+    DARK,
+    "streak-dark.svg",
+)
+
+generate_streak_card(
+    LIGHT,
+    "streak.svg",
+)
 
 
 # ============================================================
 # SUMMARY
 # ============================================================
 
+stats = calculate_streaks(daily)
+
 print("--------------------------------------")
-print("GITHUB ACTIVITY GRAPH UPDATED")
+print("GITHUB ACTIVITY AND STREAK UPDATED")
 print("--------------------------------------")
 print(f"Username: {USERNAME}")
 print(f"Timezone: {TIMEZONE}")
-print(f"Period: {START_DATE} to {TODAY}")
-print(f"Total unique commits: {TOTAL}")
+print(f"Graph period: {START_DATE} to {TODAY}")
+print(f"Last 31 days: {TOTAL} commits")
 print(f"Today's commits: {daily.get(TODAY, 0)}")
 print(f"Peak per day: {PEAK}")
+print(f"Total commits: {stats['total']}")
+print(f"Current streak: {stats['current']} days")
+print(f"Longest streak: {stats['longest']} days")
 print("--------------------------------------")
