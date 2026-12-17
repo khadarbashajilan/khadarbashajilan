@@ -124,7 +124,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="276.17"
+          width="276.14"
           height="8"
           fill="#3572A5"
         />
@@ -132,9 +132,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="276.17"
+          x="276.14"
           y="0"
-          width="93.35"
+          width="93.37"
           height="8"
           fill="#3178c6"
         />
@@ -142,9 +142,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="369.52"
+          x="369.51"
           y="0"
-          width="35.6"
+          width="35.61"
           height="8"
           fill="#f1e05a"
         />
@@ -154,7 +154,7 @@
           data-testid="lang-progress"
           x="405.12"
           y="0"
-          width="29.56"
+          width="29.57"
           height="8"
           fill="#663399"
         />
@@ -162,7 +162,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="434.68"
+          x="434.69"
           y="0"
           width="17.89"
           height="8"
@@ -172,7 +172,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="442.57"
+          x="442.58"
           y="0"
           width="11.9"
           height="8"
@@ -182,7 +182,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="444.46999999999997"
+          x="444.47999999999996"
           y="0"
           width="10.52"
           height="8"
@@ -195,7 +195,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 62.06%
+        Python 62.05%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
