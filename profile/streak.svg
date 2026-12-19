@@ -6,7 +6,7 @@
     <title>All-branch commit streak</title>
 
     <desc>
-        Total commits: 385.
+        Total commits: 400.
         Current streak: 13 days.
         Longest streak: 13 days.
         Timezone: Asia/Kolkata.
@@ -32,7 +32,7 @@
               font-size="28"
               font-weight="700"
               fill="#24292f">
-            385
+            400
         </text>
 
         <text x="82.5" y="102"
